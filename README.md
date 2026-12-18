@@ -58,3 +58,19 @@ Python & Generative AI Developer
 ## Project Status
 
 Completed – Core CRM modules implemented and tested.
+## Admin Dashboard Screenshots
+
+### Dashboard - Upper Section
+![Admin Upper](./Admin%20upper.png)
+
+### Dashboard - Middle Section
+![Admin Middle](./admin%20middle.png)
+
+### Dashboard - Middle Section 2
+![Admin Middle 2](./Admin%20Middle%202.png)
+
+### Dashboard - Middle Section 3
+![Admin Middle 3](./Admin%20Middle%203.png)
+
+### Dashboard - Lower Section
+![Admin Lower](./Admin%20Lower.png)
