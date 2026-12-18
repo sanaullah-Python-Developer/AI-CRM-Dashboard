@@ -43,8 +43,7 @@ The AI CRM Dashboard is designed to manage customer relationships, employees, pr
 Install the required dependencies:
 
 ```bash
-pip install streamlit pandas
-```
+pip install -r requirements.txt```
 
 ## Run the Application
 
